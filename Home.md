@@ -4,10 +4,11 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[ISTAS Loan] | [Y-Rowz] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+[ISTAS Loan] | [[Y-Rowz](https://github.com/Y-Rowz)] | [Lien US] | [Lien US] 
+[ADAM Edouard] | [[EdouardADM](https://github.com/EdouardADM)] | [Lien US] | [Lien US] 
+[SERVAIS Gaspard] | [[servaisg](https://github.com/servaisg)] | [Lien US] | [Lien US] 
+[NOPPE Hugo] | [[NoppeHugo](https://github.com/NoppeHugo)] | [Lien US] | [Lien US] 
+[DERRUINE Gaspard] | [[MonsieurLoki](https://github.com/MonsieurLoki)] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
