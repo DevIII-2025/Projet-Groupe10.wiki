@@ -20,7 +20,7 @@
 
    [5.b US persos détaillées](https://github.com/DevIII-2025/Projet-Groupe10/wiki/Us-personelles)
 
-   [5.c Utilisation Firebase](https://github.com/DevIII-2025/Projet-Groupe10/wiki/Firebase)
+   [5.c Utilisation Supabase](https://github.com/DevIII-2025/Projet-Groupe10/wiki/Supabase)
 
 6. 
     [6.a Déploiement](https://github.com/DevIII-2025/Projet-Groupe10/wiki/deploiement)
