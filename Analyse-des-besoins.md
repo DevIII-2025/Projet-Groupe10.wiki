@@ -26,6 +26,8 @@ Notre client est un assistant réalisateur expérimenté, avec 35 ans de carriè
 
 ### 1.2.1 Organisation des interactions avec le client
 
+Les interactions avec le client sont organisées sous forme de réunions périodiques et d’échanges via email ou via Edouard qui est en contact direct avec lui. Un suivi des discussions est tenu pour assurer l’évolution du projet selon ses attentes.
+
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
@@ -33,7 +35,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+| 15/02/2025             |      Version mobile ? Site ? Application ?                 | Mobile + Site Web => Parfait pour lui, il demande à ce que la version mobile du site web soit optimale.                   |
 |              |                       |                    |
 |              |                       |                    |
 
