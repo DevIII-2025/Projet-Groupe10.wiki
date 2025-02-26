@@ -18,7 +18,9 @@
  
 ## 1.1 Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Notre client est un assistant réalisateur expérimenté, avec 35 ans de carrière dans le cinéma. Passionné par l’industrie du film, il a travaillé sur de nombreux projets, allant des films aux publicités. Il collabore notamment avec Coca-Cola et Marvel pour la réalisation de spots publicitaires, ce qui lui permet d’allier son savoir-faire cinématographique à des productions de grande envergure.
+
+À 60 ans, il possède une vaste expérience du secteur et un regard affûté sur le monde du cinéma. Il cherche une plateforme qui lui permettrait non seulement de partager son expertise et ses critiques, mais aussi de découvrir de nouveaux talents et tendances cinématographiques. Il apprécie les échanges constructifs avec d’autres passionnés et souhaite un espace interactif où il pourrait suivre d’autres cinéphiles et professionnels du métier.
 
 ## 1.2 Contacts avec le client
 
