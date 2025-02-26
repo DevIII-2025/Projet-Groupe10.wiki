@@ -115,6 +115,7 @@ Fournir également avant d'implémenter :
 - L’utilisateur peut cliquer sur un film pour voir ses détails.  
 - La page affiche les informations principales du film.  
 - La note moyenne et les commentaires les plus populaires/récents sont visibles.  
+- Avoir intégré un système d'évaluation (étoiles, notes /5, ...)
 
 **Priorité** : TH (Très Haute)  
 **Dépendances** : US-2.1 (Rechercher un film)  
@@ -134,6 +135,16 @@ Fournir également avant d'implémenter :
 **Priorité** : H (Haute)  
 **Dépendances** : Aucune  
 
+### US-3.2 : Modifier une liste
+**Description** : En tant qu’utilisateur, je souhaite pouvoir modifier une liste de films existante afin d’ajouter, retirer ou réorganiser des films.  
+
+**Critères d’acceptation** :  
+- L’utilisateur peut ajouter ou retirer des films de sa liste.  
+- L’utilisateur peut modifier le nom et la visibilité de la liste.  
+- Les modifications sont enregistrées et visibles immédiatement.
+
+### **Priorité** : H (Haute)  
+### **Dépendances** : US-3.1 
 ---
 
 ## EPIC 4 : Interaction et Engagement  
