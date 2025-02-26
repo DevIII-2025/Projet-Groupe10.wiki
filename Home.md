@@ -1,4 +1,4 @@
-# Dev Web - Groupe 10 - Projet [nom_projet]
+# Dev Web - Groupe 10 - Projet CritiQ
 
 ## Membres du groupe
 
@@ -13,7 +13,11 @@ DERRUINE Gaspard | [MonsieurLoki](https://github.com/MonsieurLoki) | [Lien US] |
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Notre projet est un site web dédié aux passionnés de cinéma, leur permettant de découvrir des films, de donner leur avis et d’écrire des critiques. Les utilisateurs pourront créer des listes personnalisées, ajouter des films à leurs favoris et explorer ceux des autres. Il sera aussi possible de suivre d’autres membres pour découvrir leurs recommandations et critiques.
+
+- Besoin : Offrir une plateforme interactive où les amateurs de cinéma peuvent partager leurs opinions et découvrir de nouveaux films grâce aux avis et recommandations d’autres utilisateurs.
+- Cible : Cinéphiles, critiques amateurs et toute personne cherchant à échanger sur le cinéma.
+- Client : Monsieur B. RAMSAMY.
 
 ## Technologies choisies
 
