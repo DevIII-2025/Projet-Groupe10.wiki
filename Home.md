@@ -30,8 +30,8 @@ DERRUINE Gaspard | [MonsieurLoki](https://github.com/MonsieurLoki) | [Lien US] |
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/orgs/DevIII-2025/projects)
+* [Gestionnaire de temps](https://app.clockify.me/dashboard)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
