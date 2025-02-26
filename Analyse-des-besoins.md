@@ -62,6 +62,37 @@ Actuellement, Olivier et la communauté cinéphile qu'il représente doivent nav
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
+La solution envisagée est une plateforme web inspirée de Letterboxd mais avec des fonctionnalités spécifiques adaptées aux besoins identifiés:
+
+**Fonctionnalités principales:**
+
+1️⃣ Création et gestion de comptes
+
+Inscription avec nom, pseudo, email et mot de passe.
+Connexion sécurisée et récupération de mot de passe.
+2️⃣ Recherche et découverte de films
+
+Moteur de recherche pour trouver des films.
+Fiches détaillées avec synopsis, casting, notes et avis.
+Système de recommandations basé sur les préférences.
+3️⃣ Notation et critiques
+
+Notation des films (0,5 à 5 étoiles).
+Ajout de critiques courtes et longues avec affichage des plus populaires.
+4️⃣ Gestion des listes et favoris
+
+Création de listes thématiques (publiques ou privées).
+Ajout et organisation des films dans les listes.
+Ajout de films aux favoris pour un accès rapide.
+5️⃣ Interaction sociale et engagement
+
+Recherche et suivi d’autres utilisateurs.
+Flux d’activité pour voir les interactions des utilisateurs suivis.
+6️⃣ Modération et sécurité
+
+Signalement et suppression des commentaires inappropriés par les modérateurs.
+
+
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
 
