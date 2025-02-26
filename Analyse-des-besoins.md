@@ -43,10 +43,20 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 # 2. Description du Projet
 
 ## 2.1 Contexte
+Le monde du cinéma fait toujours parler, que ce soit entre passionnés ou simples curieux. Avec le numérique qui prend de plus en plus de place, les plateformes d’échange sont devenues indispensables pour la communauté cinéphile. Olivier, assistant réalisateur, a envie de créer un espace dédié où les amateurs de films peuvent discuter, partager leurs avis, découvrir de nouvelles pépites et créer du contenu personnalisé autour de leurs œuvres préférées.
 
 ## 2.2. Description du besoin 
 
 _[claire et complète + comment il se débrouille actuellement]_
+
+Le besoin identifié est de créer une plateforme interactive permettant aux cinéphiles de:
+
+Découvrir des films via un système de recommandation
+Partager leurs avis et critiques sur les films visionnées
+Organiser leur expérience cinématographique (listes, favoris)
+Créer une communauté d'échange autour du cinéma
+
+Actuellement, Olivier et la communauté cinéphile qu'il représente doivent naviguer entre différentes plateformes (réseaux sociaux, forums spécialisés, applications de notation) pour satisfaire ces besoins, ce qui diminue l'expérience et limite les interactions entre utilisateurs.
 
 ## 2.3. Solution imaginée avec le client 
 
