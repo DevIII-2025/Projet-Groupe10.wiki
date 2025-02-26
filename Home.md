@@ -17,7 +17,7 @@ Notre projet est un site web dédié aux passionnés de cinéma, leur permettant
 
 - Besoin : Offrir une plateforme interactive où les amateurs de cinéma peuvent partager leurs opinions et découvrir de nouveaux films grâce aux avis et recommandations d’autres utilisateurs.
 - Cible : Cinéphiles, critiques amateurs et toute personne cherchant à échanger sur le cinéma.
-- Client : Monsieur B. RAMSAMY.
+- Client : Olivier, assistant réalisateur.
 
 ## Technologies choisies
 
