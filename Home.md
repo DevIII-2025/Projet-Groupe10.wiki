@@ -17,9 +17,11 @@ DERRUINE Gaspard | [MonsieurLoki](https://github.com/MonsieurLoki) | [Lien US] |
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend :  
+-PostgreSQL  
+-Supabase  
+* Frontend :  
+-React
 
 ## Site du projet
 
