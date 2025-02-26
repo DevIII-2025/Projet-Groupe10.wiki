@@ -64,31 +64,31 @@ _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possibl
 
 La solution envisagée est une plateforme web inspirée de Letterboxd mais avec des fonctionnalités spécifiques adaptées aux besoins identifiés:
 
-**Fonctionnalités principales:**
+### Fonctionnalités principales:
 
-1️⃣ Création et gestion de comptes
+**Création et gestion de comptes**
 
 Inscription avec nom, pseudo, email et mot de passe.
 Connexion sécurisée et récupération de mot de passe.
-2️⃣ Recherche et découverte de films
+**Recherche et découverte de films**
 
 Moteur de recherche pour trouver des films.
 Fiches détaillées avec synopsis, casting, notes et avis.
 Système de recommandations basé sur les préférences.
-3️⃣ Notation et critiques
+**Notation et critiques**
 
 Notation des films (0,5 à 5 étoiles).
 Ajout de critiques courtes et longues avec affichage des plus populaires.
-4️⃣ Gestion des listes et favoris
+**Gestion des listes et favoris**
 
 Création de listes thématiques (publiques ou privées).
 Ajout et organisation des films dans les listes.
 Ajout de films aux favoris pour un accès rapide.
-5️⃣ Interaction sociale et engagement
+**Interaction sociale et engagement**
 
 Recherche et suivi d’autres utilisateurs.
 Flux d’activité pour voir les interactions des utilisateurs suivis.
-6️⃣ Modération et sécurité
+**Modération et sécurité**
 
 Signalement et suppression des commentaires inappropriés par les modérateurs.
 
@@ -96,17 +96,78 @@ Signalement et suppression des commentaires inappropriés par les modérateurs.
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
 _En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
 
+Ce projet apporte une vraie plus-value pour Olivier et toute la communauté cinéphile :
+
+Tout au même endroit : Plus besoin de jongler entre plusieurs plateformes ! Ici, on retrouve tout ce qui touche au cinéma : découverte, critiques, notes et échanges entre passionnés.
+
+Une vraie communauté cinéphile : Un espace dédié où les amateurs de cinéma peuvent se connecter, partager leurs goûts et échanger sur leurs films préférés.
+
+Un outil utile pour les pros : Pour Olivier, qui travaille dans le cinéma, c’est aussi un moyen de suivre les tendances, voir ce qui plaît au public et s’inspirer des avis.
+
+Mettre en avant son expertise : Chaque cinéphile peut partager son avis, créer des listes et gagner en reconnaissance auprès d’une communauté qui partage la même passion.
+
+Des recommandations de films populaires : La plateforme met en avant les films les plus appréciés et discutés par la communauté, pour permettre aux utilisateurs de découvrir facilement les incontournables du moment.
+
 ## 2.5. Contraintes 
 
 _[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+
+**Contraintes client:**
+
+Technologie et architecture : Développement web responsive avec un framework moderne et une base de données adaptée.
+
+Sécurité et authentification : Connexion sécurisée et sécurisation des données personnelles.
+
+Recommandations et gestion des films : Système de recommandations basé sur les films populaires et stockage optimisé des données.
+
+Interaction et modération : Flux d’activité en temps réel et système de modération des contenus.
+
+**Contraintes client:**
+
+Interface intuitive accessible aux utilisateurs de tous âges
+
+A définir encore
+**Contraintes de planning:**
+
+Nous avons 3 mois pour terminer le projet.
 
 ## 2.6. Alternatives existantes
  
 _[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
 
+| Plateforme  | Forces  | Faiblesses par rapport à notre projet  |
+|-------------|---------|----------------------------------------|
+| **Letterboxd**  | Interface élégante, communauté active, système de listes  | Moins orienté sur les recommandations personnalisées, fonctionnalités sociales limitées  |
+| **IMDb**  | Base de données complète, informations détaillées  | Aspect communautaire limité, interface peu moderne, dominance des contenus américains  |
+| **AlloCiné**  | Forte présence française, actualités cinéma  | Orientation commerciale, critiques professionnelles dominantes  |
+
+**Avantages distinctifs de notre projet:**
+
+Un vrai réseau social cinéphile : Suivi entre utilisateurs et interactions sociales.
+
+Recommandations basées sur les films populaires : Découverte des films les plus appréciés par la communauté.
+
+Une plateforme interactive : Création de listes, critiques accessibles et engagement des utilisateurs.
+
+Une alternative plus locale et diversifiée : Contenus moins centrés sur les productions américaines, contrairement à IMDb.
+
+Une expérience centrée sur les cinéphiles : Moins commerciale qu’AlloCiné, plus axée sur les échanges et découvertes.
+
 ## 2.7. Objectifs long terme de ce projet 
 
 _[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+
+**Vision**
+
+Lancer une application mobile native.
+Intégrer des services de streaming pour voir où regarder les films.
+Mettre en place un modèle freemium pour des fonctionnalités avancées.
+
+**Maintenance & évolution**
+
+Mises à jour régulières de la base de films et de l’interface.
+Correction des bugs et optimisation.
+Ajout de nouvelles fonctionnalités selon les tendances.
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
