@@ -48,11 +48,10 @@ Nous avons retenu **React et SolidJS** pour le frontend, après une comparaison 
 - **React vs Vue vs SolidJS :**
   - **React** est le framework le plus utilisé, bénéficiant d’une immense communauté et d’un large écosystème (Next.js, Tailwind, etc.).
   - **SolidJS**, plus récent, offre une **performance supérieure à React** en évitant le Virtual DOM, ce qui améliore l’interactivité et réduit la charge du navigateur.
-  - Vue.js aurait été une alternative solide, mais React/SolidJS offrent une meilleure flexibilité et une meilleure intégration avec notre backend.
+  - Next.js aurait été une alternative solide, mais React/SolidJS offrent une meilleure flexibilité et une meilleure intégration avec notre backend.
 
 📌 **Sources :**
 1. [Comparaison React vs SolidJS](https://blog.openreplay.com/solidjs-vs-react-a-deep-dive/)
-2. [Vue.js vs React](https://www.freecodecamp.org/news/react-vs-vue-which-one-should-you-use/)
 
 ---
 
