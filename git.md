@@ -6,7 +6,7 @@
 ```
 ## 1. Explication et justification du git workflow utilisé
 
-🚀**Workflow GitHub pour la gestion de projet **🔧
+# 🚀 Workflow GitHub pour la gestion de projet 🔧
 
 1️⃣ **Création des branches**
    
@@ -30,7 +30,7 @@
 ```git commit -m "feat: ajout de la page de login avec validation"```
 
 
-3️⃣ ** Push vers GitHub**
+3️⃣ **Push vers GitHub**
 - Une fois terminé, poussez vos changements vers GitHub :
 
 ```git push origin feature/ajout-page-login```
@@ -45,14 +45,13 @@
 ```feat: ajout de la page de login```
 
 
-🔹Description :
-```Cette PR ajoute la page de login avec :
-
-    Validation des champs (email, mot de passe)
-    Redirection après connexion réussie
-    Affichage des messages d'erreur
-
-Référence : Issue #23```
+🔹Description :  
+Cette PR ajoute la page de login avec :   
+- Validation des champs (email, mot de passe)  
+- Redirection après connexion réussie   
+- Affichage des messages d'erreur  
+   
+Référence : Issue #23
 
 
 5️⃣ **Revue de code (Code Review)**
