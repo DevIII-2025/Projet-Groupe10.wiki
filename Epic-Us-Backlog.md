@@ -184,3 +184,37 @@ Fournir également avant d'implémenter :
 
 **Priorité** : H (Haute)  
 **Dépendances** : US-4.2 (Mettre un commentaire)
+
+## EPIC 6 : Déploiement et Infrastructure
+### US-6.1 : Déploiement de l'application via Docker  
+**Description** : En tant que développeur, je souhaite déployer l’application sur un Raspberry Pi ou un serveur local en utilisant Docker, afin de simplifier la gestion des dépendances et assurer une portabilité optimale.  
+
+**Critères d’acceptation** :  
+- L’application doit pouvoir être conteneurisée avec Docker.  
+- Le déploiement doit être automatisé via un script ou un fichier de configuration.  
+- L’application fonctionne correctement après le déploiement sur l’infrastructure cible.  
+
+**Priorité** : TH (Très Haute)  
+**Dépendances** : Aucune  
+
+### US-6.2 : Gestion de la base de données et des services associés  
+**Description** : En tant qu’administrateur, je souhaite configurer et gérer la base de données ainsi que les services associés afin d’assurer la persistance et l’intégrité des données.  
+
+**Critères d’acceptation** :  
+- La base de données doit être accessible et opérationnelle après le déploiement.  
+- Les services associés (ex : authentification, stockage, logs) doivent être configurés et fonctionnels.  
+- Un mécanisme de sauvegarde et de restauration des données doit être mis en place.  
+
+**Priorité** : H (Haute)  
+**Dépendances** : US-6.1 (Déploiement de l'application via Docker)  
+
+### US-6.3 : Support de plusieurs caméras et localisations (futur)  
+**Description** : En tant qu’architecte système, je souhaite configurer l’infrastructure pour supporter plusieurs caméras et localisations afin d’assurer une évolutivité du projet.  
+
+**Critères d’acceptation** :  
+- L’infrastructure doit être conçue pour accueillir plusieurs flux vidéo simultanés.  
+- Une architecture distribuée doit être envisagée pour gérer la charge.  
+- Des tests de performance doivent être réalisés pour évaluer la scalabilité.  
+
+**Priorité** : M (Moyenne)  
+**Dépendances** : US-6.1 (Déploiement de l'application via Docker), US-6.2 (Gestion de la base de données et des services associés)
