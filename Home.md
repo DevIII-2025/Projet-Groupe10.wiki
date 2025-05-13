@@ -24,7 +24,6 @@ Notre projet est un site web dédié aux passionnés de cinéma, leur permettant
 * Backend :  
 -Django  
 -PostgreSQL  
--Supabase  
 * Frontend :  
 -React
 
