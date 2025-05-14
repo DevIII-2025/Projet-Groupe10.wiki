@@ -47,8 +47,6 @@ Le monde du cinéma fait toujours parler, que ce soit entre passionnés ou simpl
 
 ## 2.2. Description du besoin 
 
-_[claire et complète + comment il se débrouille actuellement]_
-
 Le besoin identifié est de créer une plateforme interactive permettant aux cinéphiles de:
 
 Découvrir des films via un système de recommandation
