@@ -29,7 +29,7 @@ Notre projet est un site web dédié aux passionnés de cinéma, leur permettant
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://test.critiq.ovh/login)
 
 
 ## Liens vers les outils
@@ -39,5 +39,4 @@ Notre projet est un site web dédié aux passionnés de cinéma, leur permettant
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ...
 
