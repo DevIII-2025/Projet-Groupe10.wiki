@@ -14,18 +14,11 @@
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
 
-## 1.2 Diagramme de classes UML
-
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
-
-
 # 2. Schémas, diagrammes et infos
 
 ## 2.1 Diagrammes liés à la base de données
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![image](https://github.com/user-attachments/assets/52f9a779-db5f-40e4-b981-6ad93ee35b6a)
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
