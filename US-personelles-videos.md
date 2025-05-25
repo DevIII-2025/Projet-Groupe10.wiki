@@ -18,3 +18,6 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+
+## Gaspard Derruine
+https://ephec-my.sharepoint.com/:v:/g/personal/he202278_students_ephec_be/EY7soFgL7O9JqLTCYUWF9y0BL3MVasmCeLyNvw4Y96pxIg?e=A1mnAy
