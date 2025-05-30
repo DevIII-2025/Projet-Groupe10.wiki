@@ -21,3 +21,6 @@ Elle doit contenir dans cet ordre :
 
 ## Gaspard Derruine
 https://ephec-my.sharepoint.com/:v:/g/personal/he202278_students_ephec_be/EY7soFgL7O9JqLTCYUWF9y0BL3MVasmCeLyNvw4Y96pxIg?e=A1mnAy
+
+## Edouard Adam
+https://youtu.be/DKMsLwesgcY
