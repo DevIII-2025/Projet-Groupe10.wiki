@@ -97,17 +97,6 @@ Fournir également avant d'implémenter :
 **Priorité** : H (Haute)  
 **Dépendances** : Aucune  
 
-### US-2.2 : Rechercher un utilisateur  
-**Description** : En tant qu’utilisateur, je souhaite pouvoir rechercher d’autres utilisateurs pour consulter leur profil et interagir avec eux (suivre, bloquer/débloquer).  
-
-**Critères d’acceptation** :  
-- L’utilisateur peut entrer un pseudo dans la barre de recherche.  
-- Une liste d’utilisateurs correspondant à la recherche s’affiche.  
-- L’utilisateur peut cliquer sur un profil pour accéder à la page de l’utilisateur.  
-
-**Priorité** : M (Moyenne)  
-**Dépendances** : Aucune  
-
 ### US-2.3 : Accéder à un film  
 **Description** : En tant qu’utilisateur, je souhaite accéder à la page détaillée d’un film pour voir ses informations (titre, réalisateur, synopsis, date de sortie, casting, affiche, notes, commentaires).  
 
