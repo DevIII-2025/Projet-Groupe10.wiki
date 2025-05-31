@@ -30,3 +30,5 @@ https://youtu.be/dqojtmAx8fU
 
 ## Hugo Noppe
 https://ephec.sharepoint.com/:v:/r/sites/DevIII-Etudiants2025-B10-Critiques/Documents%20partages/B10-Critiques/[US_Perso_Noppe_Hugo.mp4](https://ephec.sharepoint.com/:v:/r/sites/DevIII-Etudiants2025-B10-Critiques/Documents%20partages/B10-Critiques/US_Perso_Noppe_Hugo.mp4?csf=1&web=1&e=oc9wIH)?csf=1&web=1&e=oc9wIH
+
+Commits principaux : https://github.com/DevIII-2025/Projet-Groupe10/commit/43ad3ff2f8fa152824dff5156efacef46d5f3235
