@@ -25,6 +25,9 @@ https://ephec-my.sharepoint.com/:v:/g/personal/he202278_students_ephec_be/EY7soF
 ## Edouard Adam
 https://youtu.be/DKMsLwesgcY
 
+## Loan Istas
+https://youtu.be/4T4oFpS6eZE
+
 ## Gaspard Servais
 https://youtu.be/dqojtmAx8fU
 
