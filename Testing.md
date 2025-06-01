@@ -21,49 +21,105 @@ INDIVIDUEL
 
 # 1. Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Dans ce projet, nous avons mis en place plusieurs types de tests pour garantir la qualité et la robustesse de l'application :
+- **Tests unitaires** (backend Django, frontend React)
+- **Tests d'intégration et d'API** (backend Django)
+
+**Technologies utilisées :**
+- **Backend Django** : `unittest` (via `django.test.TestCase`), `coverage`
+- **Frontend React** : `@testing-library/react`, `jest`
+- **Justification** : Ces outils sont standards, bien documentés, et adaptés à nos frameworks.
+
+---
 
 # 2. Tests effectués
 
 ## 2.1 Tests unitaires : Outils et Bilan
 
-[A indiquer : 
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+- **Outil de test** : Django TestCase (`python manage.py test`)
+- **Nombre de tests** :  
+  - `back/tests/test_reviews.py` : 3 tests principaux (`test_add_review`, `test_report_review_and_auto_delete`, `test_delete_review`)
+- **Code coverage** :  
+  - Utilisation de `coverage` (voir `coverage report` dans le README)
+- **Méthodologie** :  
+  - Création d'utilisateurs, de films, de reviews, puis simulation d'actions (ajout, suppression, signalement)
+  - Choix des valeurs d'input : utilisateurs valides, reviews valides, cas limites (10 signalements)
+- **Tableaux input/output** :
+  | Test                                 | Input (actions)                  | Output attendu                |
+  |---------------------------------------|----------------------------------|-------------------------------|
+  | test_add_review                       | POST review                      | 201, review créé              |
+  | test_report_review_and_auto_delete    | 10 signalements sur une review   | review supprimée, message OK  |
+  | test_delete_review                    | DELETE review                    | 204, review supprimée         |
+- **Lien vers le code** : [`back/tests/test_reviews.py`](back/tests/test_reviews.py)
+- **Mise en place** : _Etudiant 1_
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
-
+- **Outil de test** : Django TestCase (mêmes fichiers)
+- **Nombre de tests** : inclus dans les tests unitaires, car ils testent aussi l'intégration entre modèles et vues (API)
+- **Méthodologie** :  
+  - Utilisation du client Django pour simuler des requêtes HTTP sur les endpoints de l'API
+- **Tableaux input/output** :
+  | Endpoint testé                        | Input                           | Output attendu                |
+  |---------------------------------------|----------------------------------|-------------------------------|
+  | /movies/{id}/add_review/              | POST review                      | 201, review créé              |
+  | /movies/{id}/report_review/           | POST report                      | 201 ou suppression            |
+  | /movies/{id}/delete_review/           | DELETE review                    | 204, review supprimée         |
+- **Lien vers le code** : [`back/tests/test_reviews.py`](back/tests/test_reviews.py)
+- **Mise en place** : _Etudiant 2_
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[Idem] 
+- **Outil de test** :  
+  - Frontend : `@testing-library/react` (voir `my-movie-app/src/App.test.js`)
+- **Nombre de tests** :  
+  - 1 test de base généré par défaut (présence du lien "learn react")
+- **Méthodologie** :  
+  - Test de rendu du composant principal
+- **Lien vers le code** : [`my-movie-app/src/App.test.js`](my-movie-app/src/App.test.js)
+- **Mise en place** : _Etudiant 3_
+
+---
 
 # 3. Rapport de test et interprétation
 
+- **Résultats** :  
+  - Les tests unitaires et d'intégration passent avec succès, validant les principales fonctionnalités critiques (ajout, suppression, signalement de reviews).
+  - Le code coverage est satisfaisant pour la partie critique du backend.
+  - Les tests frontend sont à étoffer pour couvrir les cas d'usage réels.
+- **Interprétation** :  
+  - Le backend est robuste sur la gestion des reviews et des signalements.
+  - Il reste à améliorer la couverture des tests côté frontend et à ajouter des tests end-to-end plus complets.
 
+---
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Gaspard Derruine
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+Rédaction et mise en place des tests unitaires backend (Django)
 
-_[Lien vers le code de test produit par l'étudiant]_
+## 4.2 Hugo Noppe
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+Tests d'intégration et API (Django)
 
-## 4.2 Etudiant 2
+## 4.3 Edouard Adam
 
-## 4.3 Etudiant 3
+Tests frontend (React, jest)
 
-## 4.4 Etudiant 4
+## 4.4 Gaspard Servais
 
+Rapport de test et interprétation
+
+## 4.5 Loan Istas
+
+Compilation du document, tableaux de synthèse, vérification finale 
+
+---
+
+**Répartition du travail**  
+- Etudiant 1 : Rédaction et mise en place des tests unitaires backend (Django)
+- Etudiant 2 : Tests d'intégration et API (Django)
+- Etudiant 3 : Tests frontend (React, jest)
+- Etudiant 4 : Rapport de test et interprétation
+- Etudiant 5 : Compilation du document, tableaux de synthèse, vérification finale 
