@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-ISTAS Loan | [Y-Rowz](https://github.com/Y-Rowz) | [Lien US] | [Lien US] 
+ISTAS Loan | [Y-Rowz](https://github.com/Y-Rowz) | [[Lien US]](https://github.com/DevIII-2025/Projet-Groupe10/issues/39) | [Lien US] 
 ADAM Edouard | [EdouardADM](https://github.com/EdouardADM) | [Lien US] | [Lien US] 
 SERVAIS Gaspard | [servaisg](https://github.com/servaisg) | [Lien US] | [Lien US] 
 NOPPE Hugo | [NoppeHugo](https://github.com/NoppeHugo) | [Lien US] | [Lien US] 
