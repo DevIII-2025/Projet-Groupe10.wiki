@@ -160,20 +160,30 @@ Fournir également avant d'implémenter :
 **Dépendances** : US-2.3 (Accéder à un film)  
 
 ---
-
 ## EPIC 5 : Modération  
-- Offrir aux modérateurs la possibilité de gérer les commentaires inappropriés.  
+- Offrir aux modérateurs la possibilité de gérer les commentaires inappropriés.    
 
-### US-5.1 : Supprimer un commentaire  
-**Description** : En tant que modérateur, je souhaite pouvoir supprimer un commentaire qui ne respecte pas les conditions d’utilisation.  
+### US-5.1 : Gérer la modération des commentaires  
+**Description** :  
+En tant que modérateur ou utilisateur, je souhaite qu’un système de modération des commentaires soit mis en place, afin de pouvoir signaler les commentaires inappropriés et permettre aux modérateurs de les gérer (notamment les supprimer) conformément aux conditions d’utilisation.  
 
 **Critères d’acceptation** :  
-- Un modérateur peut voir la liste des commentaires signalés.  
-- Un modérateur peut supprimer un commentaire, et celui-ci disparaît du site.  
+- Un utilisateur peut signaler un commentaire inapproprié.  
+
+- Les commentaires signalés sont enregistrés et visibles dans une interface dédiée aux modérateurs.  
+
+- Un modérateur peut consulter la liste des commentaires signalés.  
+
+- Un modérateur peut supprimer un commentaire signalé, et celui-ci disparaît immédiatement du site.  
+
+- Une confirmation est affichée après suppression  
 
 **Priorité** : H (Haute)  
-**Dépendances** : US-4.2 (Mettre un commentaire)
+**Dépendances** : US-4.2 (Mettre un commentaire)  
 
+**Implémentation des rôles (modérateur/utilisateur)**  
+
+---
 ## EPIC 6 : Déploiement et Infrastructure
 ### US-6.1 : Déploiement de l'application via Docker  
 **Description** : En tant que développeur, je souhaite déployer l’application sur un Raspberry Pi ou un serveur local en utilisant Docker, afin de simplifier la gestion des dépendances et assurer une portabilité optimale.  
