@@ -18,8 +18,6 @@
 5. 
    [5.a API](https://github.com/DevIII-2025/Projet-Groupe10/wiki/API)
 
-   [5.b US persos détaillées](https://github.com/DevIII-2025/Projet-Groupe10/wiki/Us-personelles)
-
    [5.c Utilisation Supabase](https://github.com/DevIII-2025/Projet-Groupe10/wiki/Supabase)
 
 6. 
