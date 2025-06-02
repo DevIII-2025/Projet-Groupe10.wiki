@@ -44,32 +44,60 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Notre groupe de 5 personnes s'est organisé de manière structurée. Nous avons mis en place :
+
+- Des réunions régulières pour coordonner le développement
+- Une répartition des tâches entre le frontend et le backend
+- Une communication via Discord pour les échanges quotidiens
 
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+L'ambiance est bonne et nous avons su surmonter les défis techniques rencontrés, notamment :
+- L'intégration de l'API TMDB
+- La mise en place de l'authentification
+- La synchronisation entre le frontend React et le backend Django
 
 # 3. Outils utilisés
 
-
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+- GitHub pour le suivi des issues et des pull requests
+- Organisation des tâches via les branches git
 
 ## 3.2 Gestionnaire de temps
 
+- Réunions régulières pour suivre l'avancement
+- Deadlines hebdomadaires pour les fonctionnalités
+
 ## 3.3 Outils de communication et de partage
+
+- Discord pour la communication
+- GitHub pour le versioning
+- README.md pour la documentation
 
 ## 3.4 Outils de développement
 
-_[IDE, extensions, test, etc...]_
+Backend :
+- Django et Django REST Framework
+- Python-dotenv pour la gestion des variables d'environnement
+- SQLite comme base de données
+
+Frontend :
+- React
+- Tailwind CSS pour le styling
+- Node.js et npm pour la gestion des dépendances
 
 ## 3.5 Autres outils
 
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
-
+- API TMDB pour les données de films
+- Git pour le versioning
+- VS Code comme IDE principal
 
 # 4. Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+Nous avons mis en place :
+- Une structure de projet claire et organisée
+- Des commentaires explicatifs dans le code
+- Une documentation dans le README
+- Des conventions de nommage cohérentes
+- Une séparation claire entre le frontend et le backend
