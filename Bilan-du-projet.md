@@ -1,5 +1,5 @@
 # 0. Lien de la vidéo de présentation du projet 
-_[La vidéo doit être déposée dans votre canal d'équipe Teams]_
+[_vidéo de présentation du projet_](https://www.canva.com/design/DAGp--XpB-I/nCM2_0P8RZ145wGcLXEX_w/watch?utm_content=DAGp--XpB-I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha901358349)
 
 # 1. Bilan de la web app réalisée
 
