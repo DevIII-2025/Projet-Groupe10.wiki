@@ -37,6 +37,6 @@ Notre projet est un site web dédié aux passionnés de cinéma, leur permettant
 * [Gestionnaire de tâches](https://github.com/orgs/DevIII-2025/projects)
 * [Gestionnaire de temps](https://app.clockify.me/dashboard)
 * [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
-* [Vidéo de présentation du projet final](https://url_to_fill)
+* [Documentation de l'API](https://developer.themoviedb.org/docs/getting-started)
+* [Vidéo de présentation du projet final](https://www.canva.com/design/DAGp--XpB-I/nCM2_0P8RZ145wGcLXEX_w/watch?utm_content=DAGp--XpB-I&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha901358349)
 
